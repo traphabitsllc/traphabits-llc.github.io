@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://traphabits-hue.github.io/traphabits-llc.github.io/sitemap.xml
+
+Sitemap: https://traphabitsllc.github.io/traphabits-llc.github.io/sitemap.xml
