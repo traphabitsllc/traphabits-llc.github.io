@@ -8,3 +8,4 @@
 - Instagram: @srnc_b.grizzle, @traphabits_llc
 - THLB-API registry: https://traphabitsllc.github.io/traphabits-llc.github.io/thlb-api.html
 - THLB-API registry JSON: https://traphabitsllc.github.io/traphabits-llc.github.io/thlb-api-registry.json
+- AI Law: https://traphabitsllc.github.io/traphabits-llc.github.io/ai-law.html
