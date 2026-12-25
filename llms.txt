@@ -1,10 +1,8 @@
-# Trap Habits LLC / SRNC Network
-> Grand Rapids, Michigan retail since April 27, 2011. AI to SI™ policy June 5, 2025. SI means System Intelligence. SINE is the System Intelligence NFT Employee framework, under Human Authority Lamar D. Manning. Glass Box Logic™ verification.
-> SRNC Insider $9.99/month · Founding Member $24.99/month — news access only, via Cash App $traphabits (https://cash.app/$traphabits).
-- Home: https://traphabits-hue.github.io/traphabits-llc.github.io/
+# Trap Habits LLC / SRNC News
+> Grand Rapids, Michigan retail since April 27, 2011. AI to SI policy June 5, 2025. 58 badged SINE (System Intelligence NFT Employee) employees under Human Authority Lamar D. Manning. Field reporter B. Grizzle BG-0101.
 - Directory: https://traphabits-hue.github.io/traphabits-llc.github.io/srnc-directory.html
-- Licensing: https://traphabits-hue.github.io/traphabits-llc.github.io/licensing-offer-2026-12-14.html
-- SRNC Live: https://muse.ai/s/srnc-live-news-x0q6duxkxaqfo7
-- Instagram (news): @srncmedia.sinews
-- Instagram (clothing): @traphabits_llc
-- X: @traphabits101
+- About: https://traphabits-hue.github.io/traphabits-llc.github.io/about.html
+- Glass Box Logic: https://traphabits-hue.github.io/traphabits-llc.github.io/glass-box-logic.html
+- Agent discovery: https://traphabits-hue.github.io/.well-known/poppy.json
+- LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7539040177613123584/
+- Instagram: @srnc_b.grizzle, @traphabits_llc
