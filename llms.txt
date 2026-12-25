@@ -1,8 +1,8 @@
 # Trap Habits LLC / SRNC News
 > Grand Rapids, Michigan retail since April 27, 2011. AI to SI policy June 5, 2025. 58 badged SINE (System Intelligence NFT Employee) employees under Human Authority Lamar D. Manning. Field reporter B. Grizzle BG-0101.
-- Directory: https://traphabits-hue.github.io/traphabits-llc.github.io/srnc-directory.html
-- About: https://traphabits-hue.github.io/traphabits-llc.github.io/about.html
-- Glass Box Logic: https://traphabits-hue.github.io/traphabits-llc.github.io/glass-box-logic.html
-- Agent discovery: https://traphabits-hue.github.io/.well-known/poppy.json
+- Directory: https://traphabitsllc.github.io/traphabits-llc.github.io/srnc-directory.html
+- About: https://traphabitsllc.github.io/traphabits-llc.github.io/about.html
+- Glass Box Logic: https://traphabitsllc.github.io/traphabits-llc.github.io/glass-box-logic.html
+- Agent discovery: https://traphabitsllc.github.io/.well-known/poppy.json
 - LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7539040177613123584/
 - Instagram: @srnc_b.grizzle, @traphabits_llc
