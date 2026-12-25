@@ -6,3 +6,5 @@
 - Agent discovery: https://traphabitsllc.github.io/.well-known/poppy.json
 - LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7539040177613123584/
 - Instagram: @srnc_b.grizzle, @traphabits_llc
+- THLB-API registry: https://traphabitsllc.github.io/traphabits-llc.github.io/thlb-api.html
+- THLB-API registry JSON: https://traphabitsllc.github.io/traphabits-llc.github.io/thlb-api-registry.json

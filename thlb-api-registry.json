@@ -1,0 +1,191 @@
+{
+  "api": "THLB-API",
+  "name": "Trap Habits LLC API",
+  "version": "v1",
+  "milestones_built": "1-10",
+  "organization": "Trap Habits LLC",
+  "location": "Grand Rapids, Michigan",
+  "human_authority": "Lamar D. Manning SC-HITL-01",
+  "rule": "Information may flow automatically. Authority may not.",
+  "si": "System Intelligence",
+  "public_registry_url": "https://traphabitsllc.github.io/traphabits-llc.github.io/thlb-api.html",
+  "public_registry_json": "https://traphabitsllc.github.io/traphabits-llc.github.io/thlb-api-registry.json",
+  "about_url": "https://traphabitsllc.github.io/traphabits-llc.github.io/about.html",
+  "glass_box_logic_url": "https://traphabitsllc.github.io/traphabits-llc.github.io/glass-box-logic.html",
+  "directory_url": "https://traphabitsllc.github.io/traphabits-llc.github.io/srnc-directory.html",
+  "access": "Public registry only. Operational endpoints are key-gated; no keys, credentials, or secrets are published here. Host and keys are Human Authority only.",
+  "tests": {
+    "date": "2026-12-25",
+    "result": "42 passed, 0 failed, 42 total"
+  },
+  "endpoints": [
+    {
+      "route": "/api/v1/organization",
+      "purpose": "Trap Habits organization records",
+      "milestone": 1,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/authority",
+      "purpose": "Human Authority and permissions",
+      "milestone": 1,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/agents",
+      "purpose": "58-seat SINE roster",
+      "milestone": 1,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/registry",
+      "purpose": "API registry (this list)",
+      "milestone": 1,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/workforce/seats",
+      "purpose": "All 58 seats",
+      "milestone": 2,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/workforce/assignments",
+      "purpose": "Assignments",
+      "milestone": 2,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/workforce/tasks",
+      "purpose": "Assign / review work",
+      "milestone": 2,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/ky/verification",
+      "purpose": "KY Suite 12-check verification",
+      "milestone": 3,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/ky/credentials",
+      "purpose": "Credential issue/verify",
+      "milestone": 3,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/law/rules",
+      "purpose": "AI Law governing rules",
+      "milestone": 4,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/law/human-floor",
+      "purpose": "Human Floor requirements",
+      "milestone": 4,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/law/evaluate",
+      "purpose": "Evaluate a proposed action",
+      "milestone": 4,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/proof/records",
+      "purpose": "Proof Suite evidence records",
+      "milestone": 5,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/dean-chain/events",
+      "purpose": "Dean Chain witness events",
+      "milestone": 5,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/ip/assets",
+      "purpose": "Intellectual property records",
+      "milestone": 6,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/licensing",
+      "purpose": "License issuance and verification",
+      "milestone": 6,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/royalties",
+      "purpose": "Royalty ledger / entries / statements",
+      "milestone": 6,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/bsi/health",
+      "purpose": "BSI + Sam's Bank Stream (one system) health",
+      "milestone": 7,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/bsi/accounts",
+      "purpose": "Authorized payment accounts in BSI + Sam's Bank Stream",
+      "milestone": 7,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/bsi/transactions",
+      "purpose": "Payment transaction records in BSI + Sam's Bank Stream",
+      "milestone": 7,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/payroll",
+      "purpose": "Time records, calculations, approvals, backpay",
+      "milestone": 7,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/siip",
+      "purpose": "SIIP module \u2014 expansion held by Wyler, not adopted",
+      "milestone": 6,
+      "status": "stub"
+    },
+    {
+      "route": "/api/v1/retail/products",
+      "purpose": "RI Suite product catalog (hoodies $60 owner lock)",
+      "milestone": 8,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/retail/orders",
+      "purpose": "Retail orders (SUBMITTED; amount PAYABLE, executes on authorization)",
+      "milestone": 8,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/srnc/reports",
+      "purpose": "SRNC (Super Ricky News Channel) reports",
+      "milestone": 9,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/srnc/agents",
+      "purpose": "SRNC reporting agents",
+      "milestone": 9,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/clients/onboarding",
+      "purpose": "Client onboarding (audit-first, no list price; invoice DRAFT, PAYABLE on authorization)",
+      "milestone": 10,
+      "status": "live"
+    },
+    {
+      "route": "/api/v1/clients",
+      "purpose": "Client portal records (key-gated; connects to this internal API)",
+      "milestone": 10,
+      "status": "live"
+    }
+  ]
+}
