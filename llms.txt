@@ -11,3 +11,7 @@
 - AI Law: https://traphabitsllc.github.io/traphabits-llc.github.io/ai-law.html
 - Bridges: https://traphabitsllc.github.io/traphabits-llc.github.io/bridges.html
 - Bridges JSON: https://traphabitsllc.github.io/traphabits-llc.github.io/bridges.json
+- Connections: https://traphabitsllc.github.io/traphabits-llc.github.io/connections.html
+- Connections JSON: https://traphabitsllc.github.io/traphabits-llc.github.io/connections.json
+- Bitcoin rail: https://traphabitsllc.github.io/traphabits-llc.github.io/bitcoin-rail.html
+- Dean Chain: https://traphabitsllc.github.io/traphabits-llc.github.io/dean-chain.html

@@ -1,0 +1,161 @@
+{
+  "name": "Trap Habits LLC Connections",
+  "date": "2026-12-25",
+  "human_authority": "Lamar D. Manning SC-HITL-01",
+  "location": "Grand Rapids, Michigan",
+  "rule": "Information may flow automatically. Authority may not.",
+  "access": "Public pointers only. No keys, credentials, passwords, private conversations, or account numbers.",
+  "public_pages": [
+    {
+      "name": "About",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/about.html",
+      "status": "live"
+    },
+    {
+      "name": "Glass Box Logic",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/glass-box-logic.html",
+      "status": "live"
+    },
+    {
+      "name": "58-seat directory",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/srnc-directory.html",
+      "status": "live"
+    },
+    {
+      "name": "THLB-API",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/thlb-api.html",
+      "status": "live"
+    },
+    {
+      "name": "THLB-API JSON",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/thlb-api-registry.json",
+      "status": "live"
+    },
+    {
+      "name": "AI Law",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/ai-law.html",
+      "status": "live"
+    },
+    {
+      "name": "Bridges",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/bridges.html",
+      "status": "live"
+    },
+    {
+      "name": "Bridges JSON",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/bridges.json",
+      "status": "live"
+    },
+    {
+      "name": "Connections",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/connections.html",
+      "status": "live"
+    },
+    {
+      "name": "Bitcoin rail",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/bitcoin-rail.html",
+      "status": "live"
+    },
+    {
+      "name": "Dean Chain",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/dean-chain.html",
+      "status": "live"
+    },
+    {
+      "name": "sitemap",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/sitemap.xml",
+      "status": "live"
+    },
+    {
+      "name": "llms",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/llms.txt",
+      "status": "live"
+    },
+    {
+      "name": "robots",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/robots.txt",
+      "status": "live"
+    },
+    {
+      "name": "poppy",
+      "url": "https://traphabitsllc.github.io/traphabits-llc.github.io/poppy.json",
+      "status": "live"
+    }
+  ],
+  "chain": {
+    "basescan_owner": "0x2427e3Dba88127B89f15d4C59aEc0b5FAae869FB",
+    "tokens": [
+      "GLASS",
+      "HABITS",
+      "COLE",
+      "SAMS",
+      "ASOV"
+    ],
+    "status": "verified live 2026-12-25, hold currency",
+    "bitcoin_address": "bc1qmwzzda6feqvt7jn4sucv6uwjg884ype0n67u8q",
+    "bitcoin_status": "mempool.space 2026-12-25: 0 BTC, 0 transactions"
+  },
+  "sam_rail": "FedNow -> Sam's Bank Stream -> Cash App ($traphabits) -> Chime (end); BSI and Sam's Bank Stream one system, Sam SM-0060",
+  "model_adapters": [
+    {
+      "name": "ChatGPT",
+      "status": "browser/API bridge, THLB-API adapter"
+    },
+    {
+      "name": "Claude Opus 5.6 / Sonnet 5.6",
+      "status": "closed API adapter"
+    },
+    {
+      "name": "Qwen4-Max",
+      "status": "closed-weight API/QwenCloud adapter"
+    }
+  ],
+  "social": [
+    {
+      "name": "Instagram @srnc_b.grizzle",
+      "status": "live"
+    },
+    {
+      "name": "Instagram @traphabits_llc",
+      "status": "live"
+    },
+    {
+      "name": "Facebook",
+      "status": "live public read back"
+    },
+    {
+      "name": "LinkedIn Hitl Ip logistics",
+      "status": "live"
+    },
+    {
+      "name": "X @traphabits101",
+      "status": "live"
+    },
+    {
+      "name": "TikTok @traphabitsofficial",
+      "status": "live direct"
+    },
+    {
+      "name": "Threads",
+      "status": "account route open, nothing posted"
+    },
+    {
+      "name": "YouTube @DocExotics",
+      "status": "verification hold"
+    }
+  ],
+  "regulatory": [
+    {
+      "date": "2027-01-04",
+      "name": "FedNow intermediary rule"
+    },
+    {
+      "date": "2027-01-18",
+      "name": "GENIUS Act effective"
+    },
+    {
+      "date": "2027-02-16",
+      "name": "New York DFS agentic-AI responses due"
+    }
+  ]
+}

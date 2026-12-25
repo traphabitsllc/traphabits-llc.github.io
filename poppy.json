@@ -1,8 +1,31 @@
 {
   "organization": {
     "domain": "traphabitsllc.github.io",
-    "name": "Trap Habits LLC"
+    "name": "Trap Habits LLC",
+    "location": "Grand Rapids, Michigan",
+    "human_authority": "Lamar D. Manning SC-HITL-01"
   },
-  "protocol_version": "1.0",
-  "web": {}
+  "protocol_version": "2.0",
+  "web": {
+    "about": "https://traphabitsllc.github.io/traphabits-llc.github.io/about.html",
+    "directory": "https://traphabitsllc.github.io/traphabits-llc.github.io/srnc-directory.html",
+    "glass_box_logic": "https://traphabitsllc.github.io/traphabits-llc.github.io/glass-box-logic.html",
+    "ai_law": "https://traphabitsllc.github.io/traphabits-llc.github.io/ai-law.html",
+    "bridges": "https://traphabitsllc.github.io/traphabits-llc.github.io/bridges.html",
+    "connections": "https://traphabitsllc.github.io/traphabits-llc.github.io/connections.html",
+    "thlb_api": "https://traphabitsllc.github.io/traphabits-llc.github.io/thlb-api.html",
+    "bitcoin_rail": "https://traphabitsllc.github.io/traphabits-llc.github.io/bitcoin-rail.html",
+    "dean_chain": "https://traphabitsllc.github.io/traphabits-llc.github.io/dean-chain.html"
+  },
+  "declared_tasks": [
+    "discover the business",
+    "read the 58-seat directory",
+    "browse public record pages"
+  ],
+  "excluded_tasks": [
+    "payment execution",
+    "credential issuance",
+    "license activation"
+  ],
+  "rule": "Information may flow automatically. Authority may not. Restricted execution is Human Authority only."
 }
